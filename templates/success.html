@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script type="text/javascript" src="{{ url_for('static', filename='hello.js') }}"></script>
+</head>
+
+<body>
+    <div class="welcome-container">
+        <h1>Hai {{ name }}!👋</h1>
+        <p>Mie Ayam Sedang Di Masak :D</p>
+        <button onclick="klikDisini()" class="btn-hello">Klik disini</button>
+        <br><br>
+        <a href="{{ url_for('index') }}" class="btn-back">Kembali ke Login</a>
+    </div>
+</body>
+
+</html>
